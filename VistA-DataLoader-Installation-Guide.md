@@ -17,5 +17,7 @@ git clone https://github.com/vista-dataloader.git
 6. From Visual Studio, open the Data Loader.sln solution.  Rebuild all of the projects.
 7. Assuming no errors, rebuild the DataLoaderInstaller project.  Depending on whether you are building for debug or release versions, you will find an Windows installer under the DataLoaderInstall/bin directory.
 8. Install and run the VistA DataLoader client.
-9. Setup the Connection 
+9. Configure the Excel spreadsheet template with the test patient records.
+10. From the VistA DataLoader client, connect to VistA. Open the spreadsheet and import the test patient to VistA.
+11. Check the error log to see what data elements are imported successful or failed.  Failure are usually caused by misconfiguration. 
 
